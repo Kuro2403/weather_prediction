@@ -65,9 +65,9 @@ def predict(temperature, humidity, pressure, wind_speed, wind_gust,
 
     # Build result HTML
     icon  = "🌧️" if rain else "☀️"
-    label = "CÓ MƯA trong 30 phút tới" if rain else "KHÔNG MƯA trong 30 phút tới"
+    label = f"CÓ KHẢ NĂNG MƯA trong 30 phút tới ({prob:.1%})" if rain else  f"ÍT KHẢ NĂNG MƯA trong 30 phút tới ({prob:.1%})"
     clr   = "#dc3545" if rain else "#198754"
-    bar_c = "#dc3545" if prob >= 0.5 else "#198754"
+    bar_c = "#dc3545" if prob >= 0.6 else "#198754"
     pct   = int(prob * 100)
 
     return f"""

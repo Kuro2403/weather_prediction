@@ -1,0 +1,9 @@
+﻿case_name,expected,prob,artifact_threshold,pred_artifact_threshold,test_threshold,pred_test_threshold,match_expected_at_075
+TC01_nang_dep,0,0.013803,0.75,0,0.75,0,1
+TC02_dem_kho_rao,0,0.020609,0.75,0,0.75,0,1
+TC03_nhieu_may_chua_mua,0,0.055416,0.75,0,0.75,0,1
+TC04_am_cao_ap_thap,0,0.013022,0.75,0,0.75,0,1
+TC05_vua_mua_xong,1,0.998362,0.75,1,0.75,1,1
+TC06_mua_lon,1,0.999693,0.75,1,0.75,1,1
+TC07_mua_nhe_troi_thoang,0,0.924341,0.75,1,0.75,1,0
+TC08_khong_mua_nhung_xau,0,0.00733,0.75,0,0.75,0,1
